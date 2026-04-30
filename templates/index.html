@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complaint Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>📢 Welcome to Campus Complaint System</h2>
+<p>Submit your complaints here.</p>
+
+<form action="/add" method="POST">
+
+    <label>Student Name</label><br>
+    <input type="text" name="student_name" placeholder="Enter your name" required><br><br>
+
+    <label>Student ID</label><br>
+    <input type="text" name="student_id" placeholder="Enter your ID" required><br><br>
+
+    <label>Complaint Type</label><br>
+    <input type="text" name="type" placeholder="e.g. WiFi, Cleaning" required><br><br>
+
+    <label>Location (Hostel/Classroom)</label><br>
+    <input type="text" name="location" placeholder="Enter location" required><br><br>
+
+    <label>Priority</label><br>
+    <select name="priority" required>
+        <option value="">-- Select Priority --</option>
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+    </select><br><br>
+
+    <label>Description</label><br>
+    <textarea name="description" placeholder="Describe your issue" required></textarea><br><br>
+
+    <button type="submit">Submit Complaint</button>
+
+</form>
+
+</body>
+</html>
